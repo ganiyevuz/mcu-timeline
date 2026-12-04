@@ -679,7 +679,7 @@
       "tmdbId": 92782,
       "universe": "Marvel Cinematic Universe",
       "universeLabel": "MCU",
-      "rating": 6.3,
+      "rating": 6.2,
       "imdbId": "tt10857164",
       "overview": "A great student, avid gamer, and voracious fan-fic scribe, Kamala Khan has a special affinity for superheroes, particularly Captain Marvel. However, she struggles to fit in at home and at school — that is, until she gets superpowers like the heroes she’s always looked up to. Life is easier with superpowers, right?"
     },
@@ -817,7 +817,7 @@
     },
     {
       "id": "doomsday",
-      "poster": "https://image.tmdb.org/t/p/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
       "title": "Avengers: Doomsday",
       "release": 2026,
       "releaseDate": "2026-12-16",
@@ -826,7 +826,7 @@
       "phase": 6,
       "saga": "Multiverse Saga",
       "type": "film",
-      "meta": "151 min",
+      "meta": "152 min",
       "tint": "#2c6e49",
       "focus": "Doctor Doom takes centre stage as the saga's big bad, pulling heroes — and the X-Men — from across the multiverse together.",
       "point": "The Multiverse Saga's Infinity-War-scale convergence; the incursion threads finally collide.",
