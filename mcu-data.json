@@ -377,7 +377,7 @@
     },
     {
       "id": "doctor-strange",
-      "poster": "https://image.tmdb.org/t/p/w500/uGBVj3bEbCoZbDjjl9wTxcygko1.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/xf8PbyQcR5ucXErmZNzdKR0s8ya.jpg",
       "title": "Doctor Strange",
       "release": 2016,
       "chrono": 2017,
@@ -817,7 +817,7 @@
     },
     {
       "id": "doomsday",
-      "poster": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
       "title": "Avengers: Doomsday",
       "release": 2026,
       "releaseDate": "2026-12-15",
@@ -835,7 +835,7 @@
       "tmdbId": 1003596,
       "imdbId": "tt21357150",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "rating": 7.9
+      "rating": 7.7
     },
     {
       "id": "secret-wars",
