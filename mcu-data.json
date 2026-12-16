@@ -443,7 +443,7 @@
     },
     {
       "id": "ant-man-wasp",
-      "poster": "https://image.tmdb.org/t/p/w500/cFQEO687n1K6umXbInzocxcnAQz.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/4YDAODnSkxtPjvDDSJjm1JLIz0i.jpg",
       "title": "Ant-Man and the Wasp",
       "release": 2018,
       "chrono": 2018,
@@ -685,7 +685,7 @@
     },
     {
       "id": "multiverse-of-madness",
-      "poster": "https://image.tmdb.org/t/p/w500/ddJcSKbcp4rKZTmuyWaMhuwcfMz.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/dS7WNjAy8kD3Ad096IlpmKFxzN5.jpg",
       "title": "Doctor Strange in the Multiverse of Madness",
       "release": 2022,
       "chrono": 2025,
@@ -817,10 +817,10 @@
     },
     {
       "id": "doomsday",
-      "poster": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
       "title": "Avengers: Doomsday",
       "release": 2026,
-      "releaseDate": "2026-12-15",
+      "releaseDate": "2026-12-16",
       "chrono": 2027.5,
       "chronoLabel": "2027",
       "phase": 6,
@@ -835,7 +835,7 @@
       "tmdbId": 1003596,
       "imdbId": "tt21357150",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "rating": 7.7
+      "rating": 7.3
     },
     {
       "id": "secret-wars",
