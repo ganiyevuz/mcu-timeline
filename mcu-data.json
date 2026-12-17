@@ -553,7 +553,7 @@
     },
     {
       "id": "loki",
-      "poster": "https://image.tmdb.org/t/p/w500/kEl2t3OhXc3Zb9FBh1AuYzRTgZp.jpg",
+      "poster": "https://image.tmdb.org/t/p/w500/oJdVHUYrjdS2IqiNztVIP4GPB1p.jpg",
       "title": "Loki",
       "release": 2021,
       "chrono": 2023,
@@ -835,7 +835,7 @@
       "tmdbId": 1003596,
       "imdbId": "tt21357150",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "rating": 7.1
+      "rating": 6.8
     },
     {
       "id": "secret-wars",
@@ -1674,7 +1674,7 @@
       "overview": "After the events of Black Panther: Wakanda Forever, technology is pitted against magic when Riri Williams, a young, genius inventor determined to make her mark on the world, returns to her hometown of Chicago. Her unique take on building iron suits is brilliant, but in pursuit of her ambitions, she finds herself wrapped up with the mysterious yet charming Parker Robbins aka \"The Hood.\"",
       "poster": "https://image.tmdb.org/t/p/w500/dOh6MJpdlQhYpLBhzhNQeYGKTZ5.jpg",
       "tmdbId": 114471,
-      "rating": 5.3,
+      "rating": 5.2,
       "imdbId": "tt13623126"
     }
   ],
